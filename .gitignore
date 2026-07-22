@@ -1,0 +1,28 @@
+node_modules/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env copy.example
+.next/
+dist/
+# Python
+__pycache__/
+*.pyc
+
+# Ambiente e configurações
+.env
+
+# Spotify cache
+.cache
+.spotifycache
+
+# Imagens baixadas
+capas/
+
+# Arquivos gerados
+output/
+
+# VS Code
+.vscode/
